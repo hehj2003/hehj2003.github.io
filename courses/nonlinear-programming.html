@@ -1,113 +1,241 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>非线性规划理论 · 答疑讨论 — 何洪津</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
+
 <div class="page">
+
     <header class="course-header">
+
         <a class="back-link" href="../index.html#cn-teaching">← 返回主页</a>
+
         <h1>非线性规划理论</h1>
+
         <p class="course-sub">Nonlinear Programming Theory · 答疑讨论区</p>
+
     </header>
 
+
+
     <!-- 密码门 -->
+
     <div id="gate" class="gate">
+
         <div class="gate-card">
+
             <div class="gate-icon">🔒</div>
+
             <h2>课程答疑讨论区</h2>
+
             <p class="gate-hint">请输入访问密码以查看讨论内容</p>
+
             <form id="gate-form" autocomplete="off">
+
                 <input type="password" id="gate-input" placeholder="请输入密码" />
+
                 <button type="submit">解锁</button>
+
             </form>
+
             <p id="gate-error" class="gate-error">密码错误，请重试</p>
+
         </div>
+
     </div>
 
+
+
     <!-- 解锁后内容 -->
+
     <div id="content" class="content" hidden>
+
         <!-- 课件下载 -->
+
         <div class="materials">
+
             <h3>📚 课件下载</h3>
+
             <p class="materials-hint">课件已加密（打开密码与课程页密码相同），并添加宁波大学水印，请勿外传。</p>
+
+            <ul class="material-list">
+
+                <li>
+
+                    <span class="mi-index">1</span>
+
+                    <span class="mi-icon">📄</span>
+
+                    <span class="mi-name">结构优化模型和优化算法</span>
+
+                    <span class="mi-file">Lecture-1-0</span>
+
+                    <span class="mi-meta">90 页</span>
+
+                    <a class="mi-action" href="assets/nlp/Lecture-1-0-结构优化模型和优化算法.pdf" download>下载</a>
+
+                </li>
+
+                <li>
+
+                    <span class="mi-index">2</span>
+
+                    <span class="mi-icon">📄</span>
+
+                    <span class="mi-name">初识最优化：基本形式和概念</span>
+
+                    <span class="mi-file">Lecture-1-1</span>
+
+                    <span class="mi-meta">32 页</span>
+
+                    <a class="mi-action" href="assets/nlp/Lecture-1-1-Basic_Concept.pdf" download>下载</a>
+
+                </li>
+
+                <li>
+
+                    <span class="mi-index">3</span>
+
+                    <span class="mi-icon">📄</span>
+
+                    <span class="mi-name">基本概念：范数和凸集</span>
+
+                    <span class="mi-file">Lecture-1-2</span>
+
+                    <span class="mi-meta">68 页</span>
+
+                    <a class="mi-action" href="assets/nlp/Lecture-1-2_Norm_Convex_Set.pdf" download>下载</a>
+
+                </li>
+
+                <li>
+
+                    <span class="mi-index">4</span>
+
+                    <span class="mi-icon">📄</span>
+
+                    <span class="mi-name">凸函数</span>
+
+                    <span class="mi-file">Lecture-1-3</span>
+
+                    <span class="mi-meta">63 页</span>
+
+                    <a class="mi-action" href="assets/nlp/Lecture-1-3_Convex_Function.pdf" download>下载</a>
+
+                </li>
+
+                <li>
+
+                    <span class="mi-index">5</span>
+
+                    <span class="mi-icon">📄</span>
+
+                    <span class="mi-name">次梯度</span>
+
+                    <span class="mi-file">Lecture-1-4</span>
+
+                    <span class="mi-meta">36 页</span>
+
+                    <a class="mi-action" href="assets/nlp/Lecture-1-4_Subgradient.pdf" download>下载</a>
+
+                </li>
+
+                <li>
+
+                    <span class="mi-index">6</span>
+
+                    <span class="mi-icon">📄</span>
+
+                    <span class="mi-name">最优性理论</span>
+
+                    <span class="mi-file">Lecture-1-5</span>
+
+                    <span class="mi-meta">98 页</span>
+
+                    <a class="mi-action" href="assets/nlp/Lecture-1-5-Optimal_Condition.pdf" download>下载</a>
+
+                </li>
+
+                <li>
+
+                    <span class="mi-index">7</span>
+
+                    <span class="mi-icon">📄</span>
+
+                    <span class="mi-name">梯度下降方法</span>
+
+                    <span class="mi-file">Lecture-1-6</span>
+
+                    <span class="mi-meta">40 页</span>
+
+                    <a class="mi-action" href="assets/nlp/Lecture-1-6-Gradient_Method.pdf" download>下载</a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- 论文模板 -->
+        <div class="materials">
+            <h3>📝 课程论文模板</h3>
+            <p class="materials-hint">课程论文请使用此 LaTeX 模板撰写（含 nbupaper.cls 文档类、示例与说明）。</p>
             <ul class="material-list">
                 <li>
                     <span class="mi-index">1</span>
-                    <span class="mi-icon">📄</span>
-                    <span class="mi-name">结构优化模型和优化算法</span>
-                    <span class="mi-file">Lecture-1-0</span>
-                    <span class="mi-meta">90 页</span>
-                    <a class="mi-action" href="assets/nlp/Lecture-1-0-结构优化模型和优化算法.pdf" download>下载</a>
-                </li>
-                <li>
-                    <span class="mi-index">2</span>
-                    <span class="mi-icon">📄</span>
-                    <span class="mi-name">初识最优化：基本形式和概念</span>
-                    <span class="mi-file">Lecture-1-1</span>
-                    <span class="mi-meta">32 页</span>
-                    <a class="mi-action" href="assets/nlp/Lecture-1-1-Basic_Concept.pdf" download>下载</a>
-                </li>
-                <li>
-                    <span class="mi-index">3</span>
-                    <span class="mi-icon">📄</span>
-                    <span class="mi-name">基本概念：范数和凸集</span>
-                    <span class="mi-file">Lecture-1-2</span>
-                    <span class="mi-meta">68 页</span>
-                    <a class="mi-action" href="assets/nlp/Lecture-1-2_Norm_Convex_Set.pdf" download>下载</a>
-                </li>
-                <li>
-                    <span class="mi-index">4</span>
-                    <span class="mi-icon">📄</span>
-                    <span class="mi-name">凸函数</span>
-                    <span class="mi-file">Lecture-1-3</span>
-                    <span class="mi-meta">63 页</span>
-                    <a class="mi-action" href="assets/nlp/Lecture-1-3_Convex_Function.pdf" download>下载</a>
-                </li>
-                <li>
-                    <span class="mi-index">5</span>
-                    <span class="mi-icon">📄</span>
-                    <span class="mi-name">次梯度</span>
-                    <span class="mi-file">Lecture-1-4</span>
-                    <span class="mi-meta">36 页</span>
-                    <a class="mi-action" href="assets/nlp/Lecture-1-4_Subgradient.pdf" download>下载</a>
-                </li>
-                <li>
-                    <span class="mi-index">6</span>
-                    <span class="mi-icon">📄</span>
-                    <span class="mi-name">最优性理论</span>
-                    <span class="mi-file">Lecture-1-5</span>
-                    <span class="mi-meta">98 页</span>
-                    <a class="mi-action" href="assets/nlp/Lecture-1-5-Optimal_Condition.pdf" download>下载</a>
-                </li>
-                <li>
-                    <span class="mi-index">7</span>
-                    <span class="mi-icon">📄</span>
-                    <span class="mi-name">梯度下降方法</span>
-                    <span class="mi-file">Lecture-1-6</span>
-                    <span class="mi-meta">40 页</span>
-                    <a class="mi-action" href="assets/nlp/Lecture-1-6-Gradient_Method.pdf" download>下载</a>
+                    <span class="mi-icon">📦</span>
+                    <span class="mi-name">课程论文模板（LaTeX）</span>
+                    <span class="mi-file">课程论文模板.zip</span>
+                    <span class="mi-meta">ZIP</span>
+                    <a class="mi-action" href="assets/课程论文模板.zip" download>下载</a>
                 </li>
             </ul>
         </div>
-
         <!-- 答疑讨论 -->
+
         <div class="notice">
+
             <h2>💬 答疑讨论</h2>
+
             <p>本课程的疑问请在下方留言，我会定期回复；也可通过邮件或到办公室咨询。</p>
+
             <p class="contact">📧 <a href="mailto:hehongjin@nbu.edu.cn">hehongjin@nbu.edu.cn</a> · 🏫 宁波大学数学与统计学院包玉书楼306-2室</p>
+
         </div>
+
         <div id="giscus"></div>
+
     </div>
+
 </div>
 
+
+
 <script src="config.js"></script>
+
 <script>window.QA_CONFIG.giscus.term = '非线性规划理论';</script>
+
 <script src="gate.js"></script>
+
 </body>
+
 </html>
+
